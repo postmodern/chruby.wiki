@@ -21,6 +21,13 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
       <code>apt-get install automake autoconf zlib1g-dev libyaml-dev libssl-dev libreadline-dev</code>
     </td>
   </tr>
+
+  <tr>
+    <td>Mac OS X</td>
+    <td>
+      <code>brew install automake autoconf zlib libyaml openssl readline</code> (using <a href="http://mxcl.github.com/homebrew/">homebrew</a>)
+    </td>
+  </tr>
 </table>
 
 ## Install
