@@ -1,6 +1,6 @@
 ## Installing Rubies
 
-* [[Installing MRI]]
+* [[MRI]]
 
 ## Integration
 
