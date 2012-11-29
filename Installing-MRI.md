@@ -3,10 +3,10 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
 ## Requirements
 
 <table>
-  <th>
-    <td>Operating System</td>
-    <td>Command</td>
-  </th>
+  <tr>
+    <th>Operating System</th>
+    <th>Command</th>
+  </tr>
 
   <tr>
     <td>Fedora</td>
