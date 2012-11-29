@@ -1,1 +1,3 @@
-Welcome to the chruby wiki!
+## Rubies
+
+* [[Installing MRI]]
