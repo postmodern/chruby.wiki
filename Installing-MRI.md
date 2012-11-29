@@ -10,7 +10,9 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
 
   <tr>
     <td>Fedora</td>
-    <td>yum install automake autoconf zlib-devel libyaml-devel openssl-devel readline-devel</td>
+    <td>
+      <code>yum install automake autoconf zlib-devel libyaml-devel openssl-devel readline-devel</code>
+    </td>
   </tr>
 </table>
 
