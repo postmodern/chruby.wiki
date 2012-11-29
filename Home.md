@@ -1,3 +1,3 @@
-## Rubies
+## Installing Rubies
 
 * [[Installing MRI]]
