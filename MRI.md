@@ -37,4 +37,4 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
     cd ruby-1.9.3-p327
     ./configure --prefix=/usr/local/ruby-1.9.3-p237
     make
-    make install
+    sudo make install
