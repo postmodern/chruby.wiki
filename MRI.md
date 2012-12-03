@@ -11,23 +11,21 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
   <tr>
     <td><a href="http://fedoraproject.org/">Fedora</a></td>
     <td>
-      <code>yum install -y automake autoconf zlib-devel libyaml-devel openssl-devel gdbm-devel readline-devel \
-  ncurses-devel libffi-devel</code>
+      <kbd>yum install -y automake autoconf zlib-devel libyaml-devel openssl-devel gdbm-devel readline-devel ncurses-devel libffi-devel</kbd>
     </td>
   </tr>
 
   <tr>
     <td><a href="http://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
     <td>
-      <code>apt-get install -y build-essential zlib1g-dev libyaml-dev libssl-dev libgdbm-dev libreadline5-dev \ 
-  libncurses5-dev libffi-dev</code>
+      <kbd>apt-get install -y build-essential zlib1g-dev libyaml-dev libssl-dev libgdbm-dev libreadline5-dev libncurses5-dev libffi-dev</kbd>
     </td>
   </tr>
 
   <tr>
     <td>Mac OS X</td>
     <td>
-      <code>brew install automake autoconf zlib libyaml openssl gdbm readline ncurses libffi</code> (using <a href="http://mxcl.github.com/homebrew/">homebrew</a>)
+      <kbd>brew install automake autoconf zlib libyaml openssl gdbm readline ncurses libffi</kbd> (using <a href="http://mxcl.github.com/homebrew/">homebrew</a>)
     </td>
   </tr>
 </table>
