@@ -18,7 +18,7 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
   <tr>
     <td><a href="http://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
     <td>
-      <code>apt-get install -y build-essential zlib1g-dev libyaml-dev libssl-dev libreadline5-dev libnucrses5-dev</code>
+      <code>apt-get install -y build-essential zlib1g-dev libyaml-dev libssl-dev libreadline5-dev libncurses5-dev</code>
     </td>
   </tr>
 
