@@ -26,6 +26,7 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
     <td>Mac OS X</td>
     <td>
       <ol>
+        <li>Install <a href="https://developer.apple.com/downloads/index.action">Command Line Tools</a></li>
         <li>Install <a href="http://mxcl.github.com/homebrew/">Homebrew</a></li>
         <li><kbd>brew install automake autoconf zlib libyaml openssl gdbm readline ncurses libffi</kbd></li>
       </ol>
