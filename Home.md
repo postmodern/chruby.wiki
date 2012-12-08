@@ -2,6 +2,7 @@
 
 * [[MRI]]
 * [[JRuby]]
+* [[Rubinius]]
 
 ## Integration
 
