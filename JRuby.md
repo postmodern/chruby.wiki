@@ -1,0 +1,37 @@
+[JRuby] is an alternate Ruby implementation using the [Java Virtual Machine (JVM)][JVM]
+
+## Requirements
+
+<table>
+  <tr>
+    <th>Operating System</th>
+    <th>Command</th>
+  </tr>
+
+  <tr>
+    <td><a href="http://www.redhat.com/">RedHat</a> / <a href="http://fedoraproject.org/">Fedora</a></td>
+    <td>
+      <kbd>yum install -y java-1.7.0-openjdk</kbd>
+    </td>
+  </tr>
+
+  <tr>
+    <td><a href="http://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
+    <td>
+      <kbd>apt-get install -y openjdk-7-jdk</kbd>
+    </td>
+  </tr>
+
+  <tr>
+    <td>Mac OS X</td>
+    <td>Install <a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html">Oracle JDK</a></td>
+  </tr>
+</table>
+
+## Install
+
+    wget http://jruby.org.s3.amazonaws.com/downloads/1.7.1/jruby-bin-1.7.1.tar.gz
+    tar -xzvf jruby-bin-1.7.1.tar.gz -C /usr/local/
+
+[JRuby]: http://jruby.org/
+[JVM]: http://www.java.com/en/download/index.jsp
