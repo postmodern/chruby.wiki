@@ -11,14 +11,14 @@
   <tr>
     <td><a href="http://www.redhat.com/">RedHat</a> / <a href="http://fedoraproject.org/">Fedora</a></td>
     <td>
-      <kbd>yum install -y java-1.7.0-openjdk</kbd>
+      <kbd>sudo yum install -y java-1.7.0-openjdk</kbd>
     </td>
   </tr>
 
   <tr>
     <td><a href="http://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
     <td>
-      <kbd>apt-get install -y openjdk-7-jdk</kbd>
+      <kbd>sudo apt-get install -y openjdk-7-jdk</kbd>
     </td>
   </tr>
 
@@ -31,7 +31,7 @@
 ## Install
 
     wget http://jruby.org.s3.amazonaws.com/downloads/1.7.1/jruby-bin-1.7.1.tar.gz
-    tar -xzvf jruby-bin-1.7.1.tar.gz -C /usr/local/
+    sudo tar -xzvf jruby-bin-1.7.1.tar.gz -C /usr/local/
 
 [JRuby]: http://jruby.org/
 [JVM]: http://www.java.com/en/download/index.jsp
