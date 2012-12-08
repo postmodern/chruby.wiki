@@ -9,7 +9,7 @@
   </tr>
 
   <tr>
-    <td><a href="http://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
+    <td><a href="http://www.debian.org/">Debian</a></td>
     <td>
       <pre><code>sudo apt-get install -y gcc g++ automake flex bison ruby-dev rake zlib1g-dev libyaml-dev libssl-dev \
      libgdbm-dev libreadline-dev libncurses5-dev</code></pre>
