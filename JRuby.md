@@ -9,16 +9,16 @@
   </tr>
 
   <tr>
-    <td><a href="http://www.redhat.com/">RedHat</a> / <a href="http://fedoraproject.org/">Fedora</a></td>
+    <td><a href="http://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
     <td>
-      <pre><code>sudo yum install -y java-1.7.0-openjdk</code></pre>
+      <pre><code>sudo apt-get install -y openjdk-7-jdk</code></pre>
     </td>
   </tr>
 
   <tr>
-    <td><a href="http://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
+    <td><a href="http://www.redhat.com/">RedHat</a> / <a href="http://fedoraproject.org/">Fedora</a></td>
     <td>
-      <pre><code>sudo apt-get install -y openjdk-7-jdk</code></pre>
+      <pre><code>sudo yum install -y java-1.7.0-openjdk</code></pre>
     </td>
   </tr>
 
