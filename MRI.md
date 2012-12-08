@@ -9,18 +9,18 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
   </tr>
 
   <tr>
-    <td><a href="http://www.redhat.com/">RedHat</a> / <a href="http://fedoraproject.org/">Fedora</a></td>
-    <td>
-      <pre><code>sudo yum install -y gcc automake zlib-devel libyaml-devel openssl-devel gdbm-devel \
-     readline-devel ncurses-devel libffi-devel</code></pre>
-    </td>
-  </tr>
-
-  <tr>
     <td><a href="http://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
     <td>
       <pre><code>sudo apt-get install -y build-essential zlib1g-dev libyaml-dev libssl-dev libgdbm-dev \ 
      libreadline-dev libncurses5-dev libffi-dev</code></pre>
+    </td>
+  </tr>
+
+  <tr>
+    <td><a href="http://www.redhat.com/">RedHat</a> / <a href="http://fedoraproject.org/">Fedora</a></td>
+    <td>
+      <pre><code>sudo yum install -y gcc automake zlib-devel libyaml-devel openssl-devel gdbm-devel \
+     readline-devel ncurses-devel libffi-devel</code></pre>
     </td>
   </tr>
 
