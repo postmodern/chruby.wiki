@@ -31,7 +31,7 @@ update-alternatives --install /usr/bin/llvm-config llvm-config /usr/bin/llvm-con
       <ol>
         <li>Install <a href="https://developer.apple.com/downloads/index.action">Command Line Tools</a></li>
         <li>Install <a href="http://mxcl.github.com/homebrew/">Homebrew</a></li>
-        <li><pre><code>brew install flex bison llvm zlib libyaml openssl gdbm readline ncurse</code></pre></li>
+        <li><pre><code>brew install flex bison zlib libyaml openssl gdbm readline ncurse</code></pre></li>
       </ol>
     </td>
   </tr>
