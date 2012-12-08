@@ -30,7 +30,7 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
       <ol>
         <li>Install <a href="https://developer.apple.com/downloads/index.action">Command Line Tools</a></li>
         <li>Install <a href="http://mxcl.github.com/homebrew/">Homebrew</a></li>
-        <li><pre><code>brew install automake zlib libyaml openssl gdbm readline ncurses libffi</code></pre></li>
+        <li><pre><code>brew install automake zlib libyaml openssl gdbm readline libffi</code></pre></li>
       </ol>
     </td>
   </tr>
