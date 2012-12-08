@@ -11,14 +11,16 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
   <tr>
     <td><a href="http://www.redhat.com/">RedHat</a> / <a href="http://fedoraproject.org/">Fedora</a></td>
     <td>
-      <kbd>sudo yum install -y gcc automake zlib-devel libyaml-devel openssl-devel gdbm-devel readline-devel ncurses-devel libffi-devel</kbd>
+      <pre><code>sudo yum install -y gcc automake zlib-devel libyaml-devel openssl-devel gdbm-devel \
+     readline-devel ncurses-devel libffi-devel</code></pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="http://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
     <td>
-      <kbd>sudo apt-get install -y build-essential zlib1g-dev libyaml-dev libssl-dev libgdbm-dev libreadline-dev libncurses5-dev libffi-dev</kbd>
+      <pre><code>sudo apt-get install -y build-essential zlib1g-dev libyaml-dev libssl-dev libgdbm-dev \ 
+     libreadline-dev libncurses5-dev libffi-dev</code></pre>
     </td>
   </tr>
 
@@ -28,7 +30,7 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
       <ol>
         <li>Install <a href="https://developer.apple.com/downloads/index.action">Command Line Tools</a></li>
         <li>Install <a href="http://mxcl.github.com/homebrew/">Homebrew</a></li>
-        <li><kbd>brew install automake zlib libyaml openssl gdbm readline ncurses libffi</kbd></li>
+        <li><pre><code>brew install automake zlib libyaml openssl gdbm readline ncurses libffi</code></pre></li>
       </ol>
     </td>
   </tr>
