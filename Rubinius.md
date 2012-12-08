@@ -45,3 +45,7 @@ update-alternatives --install /usr/bin/llvm-config llvm-config /usr/bin/llvm-con
     ./configure --prefix=/usr/local/rubinius-2.0.0-rc1
     rake
     sudo rake install
+
+[Rubinius]: http://rubini.us/
+[LLVM]: http://llvm.org/
+[RubySpec]: http://rubyspec.org/
