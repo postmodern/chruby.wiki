@@ -1,6 +1,7 @@
 ## Installing Rubies
 
 * [[MRI]]
+* [[JRuby]]
 
 ## Integration
 
