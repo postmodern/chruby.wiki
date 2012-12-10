@@ -34,7 +34,7 @@
     sudo tar -xzvf jruby-bin-1.7.1.tar.gz -C /usr/local/
     ln -s jruby /usr/local/jruby-1.7.1/bin/ruby
 
-* **Note:** For improved performance install [jruby-launcher]:
+* **Note:** For improved start-up time install [jruby-launcher]:
 
         chruby jruby
         gem install jruby-launcher
