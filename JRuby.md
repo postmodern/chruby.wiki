@@ -32,6 +32,7 @@
 
     wget http://jruby.org.s3.amazonaws.com/downloads/1.7.1/jruby-bin-1.7.1.tar.gz
     sudo tar -xzvf jruby-bin-1.7.1.tar.gz -C /usr/local/
+    ln -s jruby /usr/local/jruby-1.7.1/bin/ruby
 
 [JRuby]: http://jruby.org/
 [JVM]: http://www.java.com/en/download/index.jsp
