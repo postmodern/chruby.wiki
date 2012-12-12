@@ -50,7 +50,7 @@ update-alternatives --install /usr/bin/llvm-config llvm-config /usr/bin/llvm-con
     wget -O rubinius-release-2.0.0-rc1.tar.gz https://github.com/rubinius/rubinius/archive/release-2.0.0-rc1.tar.gz
     tar -xzvf rubinius-release-2.0.0-rc1.tar.gz
     cd rubinius-release-2.0.0-rc1
-    ./configure --prefix=/usr/local/rubinius-2.0.0-rc1
+    ./configure --prefix=/opt/rubies/rubinius-2.0.0-rc1
     rake
     sudo rake install
 
