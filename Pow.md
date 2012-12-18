@@ -20,7 +20,7 @@ manual for details on which file to use.
 ### .powrc or .powenv
 
     source /etc/profile.d/chruby.sh
-    chruby 1.9
+    chruby $(cat .ruby-version)
 
 Adjust the paths to match your install. This assumes that you have
 installed a ruby that matches `*1.9*`.
