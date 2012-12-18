@@ -6,5 +6,6 @@
 
 ## Integration
 
+* [[Cron]]
 * [[Capistrano]]
 * [[Pow]]
