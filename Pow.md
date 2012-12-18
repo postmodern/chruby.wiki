@@ -8,12 +8,7 @@ To set a default Ruby for all pow apps, puts the following in
 
 ### ~/.powconfig
 
-    source /usr/local/share/chruby/chruby.sh
-    RUBIES=(~/.rubies/*)
-    chruby 1.9
-
-Adjust the paths to match your install. This assumes that you have
-installed a ruby that matches `*1.9*`.
+    source /etc/profile.d/chruby.sh
 
 ## Per app
 
@@ -24,8 +19,7 @@ manual for details on which file to use.
 
 ### .powrc or .powenv
 
-    source /usr/local/share/chruby/chruby.sh
-    RUBIES=(~/.rubies/*)
+    source /etc/profile.d/chruby.sh
     chruby 1.9
 
 Adjust the paths to match your install. This assumes that you have
