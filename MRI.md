@@ -47,5 +47,18 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
     make
     sudo make install
 
+### Homebrew
+
+Since [homebrew] installs all libraries into `/usr/local/opt/` by default, `./configure` will not find them by default. Instead, run `./configure` with special `--with` options:
+
+    ./configure --prefix=/opt/rubies/ruby-1.9.3-p327 \
+                --with-openssl-dir=`brew --prefix openssl` \
+                --with-readline-dir=`brew --prefix readline` \
+                --with-yaml-dir=`brew --prefix yaml` \
+                --with-gdbm-dir=`brew --prefix gdbm` \
+                --with-libffi-dir=`brew --prefix libffi`
+
+
 [Ruby]: http://www.ruby-lang.org/
 [GCC]: http://gcc.gnu.org/
+[homebrew]: http://mxcl.github.com/homebrew/
