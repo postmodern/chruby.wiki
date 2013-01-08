@@ -30,9 +30,9 @@
 
 ## Install
 
-    wget http://jruby.org.s3.amazonaws.com/downloads/1.7.1/jruby-bin-1.7.1.tar.gz
-    sudo tar -xzvf jruby-bin-1.7.1.tar.gz -C /opt/rubies/
-    sudo ln -s jruby /opt/rubies/jruby-1.7.1/bin/ruby
+    wget http://jruby.org.s3.amazonaws.com/downloads/1.7.2/jruby-bin-1.7.2.tar.gz
+    sudo tar -xzvf jruby-bin-1.7.2.tar.gz -C /opt/rubies/
+    sudo ln -s jruby /opt/rubies/jruby-1.7.2/bin/ruby
 
 * **Note:** For improved start-up time install [jruby-launcher]:
 
