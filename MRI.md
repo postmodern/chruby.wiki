@@ -40,10 +40,10 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
 
 ## Install
 
-    wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p374.tar.gz
-    tar -xzvf ruby-1.9.3-p374.tar.gz
-    cd ruby-1.9.3-p374
-    ./configure --prefix=/opt/rubies/ruby-1.9.3-p374
+    wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p385.tar.gz
+    tar -xzvf ruby-1.9.3-p385.tar.gz
+    cd ruby-1.9.3-p385
+    ./configure --prefix=/opt/rubies/ruby-1.9.3-p385
     make
     sudo make install
 
@@ -51,7 +51,7 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
 
 Since [homebrew] installs all libraries into `/usr/local/Cellar/` by default, `./configure` will not find them by default. Instead, run `./configure` with special `--with` options:
 
-    ./configure --prefix=/opt/rubies/ruby-1.9.3-p374 \
+    ./configure --prefix=/opt/rubies/ruby-1.9.3-p385 \
                 --with-openssl-dir=`brew --prefix openssl` \
                 --with-readline-dir=`brew --prefix readline` \
                 --with-yaml-dir=`brew --prefix libyaml` \
