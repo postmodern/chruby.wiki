@@ -25,6 +25,13 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
   </tr>
 
   <tr>
+    <td><a href="https://www.archlinux.org">Arch Linux</a></td>
+    <td>
+      <pre><code>sudo pacman -S base-devel libffi zlib libyaml openssl</code></pre>
+    </td>
+  </tr>
+
+  <tr>
     <td>Mac OS X</td>
     <td>
       <ol>
