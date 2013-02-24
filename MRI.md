@@ -55,6 +55,11 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
     make
     sudo make install
 
+* **Note:** MRI 2.0.0 ships with RubyGems 2.0.0, which is incompatible with [Bundler] <= 1.3.0. Currently you must
+  install the 1.3.0 pre-release:
+
+      $ gem install bundler --pre
+
 ## Install 1.9.3
 
     wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p392.tar.gz
@@ -78,3 +83,4 @@ Since [homebrew] installs all libraries into `/usr/local/Cellar/` by default, `.
 [Ruby]: http://www.ruby-lang.org/
 [GCC]: http://gcc.gnu.org/
 [homebrew]: http://mxcl.github.com/homebrew/
+[Bundler]: http://gembundler.com/
