@@ -60,8 +60,7 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
 
 Since [homebrew] installs all libraries into `/usr/local/Cellar/` by default, `./configure` will not find them by default. Instead, run `./configure` with special `--with` options:
 
-    ./configure --prefix=/opt/rubies/ruby-1.9.3-p392 \
-                --with-openssl-dir=`brew --prefix openssl` \
+    ./configure --with-openssl-dir=`brew --prefix openssl` \
                 --with-readline-dir=`brew --prefix readline` \
                 --with-yaml-dir=`brew --prefix libyaml` \
                 --with-gdbm-dir=`brew --prefix gdbm` \
