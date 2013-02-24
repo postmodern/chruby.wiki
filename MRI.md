@@ -38,7 +38,16 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
 
 * **Note:** MRI 1.9.x requires [GCC] >= 4.2.
 
-## Install
+## Install 2.0.0
+
+    wget http://ftp.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p0.tar.gz
+    tar -xzvf ruby-2.0.0-p0.tar.gz
+    cd ruby-2.0.0-p0
+    ./configure --prefix=/opt/rubies/ruby-2.0.0-p0
+    make
+    sudo make install
+
+## Install 1.9.3
 
     wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p392.tar.gz
     tar -xzvf ruby-1.9.3-p392.tar.gz
