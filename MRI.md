@@ -58,7 +58,7 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
 * **Note:** MRI 2.0.0 ships with RubyGems 2.0.0, which is incompatible with [Bundler] <= 1.3.0. Currently you must
   install the 1.3.0 pre-release:
 
-        $ gem install bundler --pre
+        $ gem install bundler -v 1.3.0
 
 ## Install 1.9.3
 
