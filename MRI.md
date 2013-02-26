@@ -55,8 +55,8 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
     make
     sudo make install
 
-* **Note:** MRI 2.0.0 ships with RubyGems 2.0.0, which is incompatible with [Bundler] < 1.3.0. Currently you must
-  install the 1.3.0 pre-release:
+* **Note:** MRI 2.0.0 ships with RubyGems 2.0.0, which is incompatible with [Bundler] < 1.3.0. You must
+  install the 1.3.0 or higher:
 
         $ gem install bundler -v 1.3.0
 
