@@ -66,7 +66,7 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
     make
     sudo make install
 
-### Homebrew
+## Homebrew
 
 Since [homebrew] installs all libraries into `/usr/local/Cellar/` by default, `./configure` will not find them by default. Instead, run `./configure` with special `--with` options:
 
