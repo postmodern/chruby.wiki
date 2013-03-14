@@ -57,7 +57,7 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
 
 * **Note:** OSX users must [update their OpenSSL CA cert bundle](https://github.com/raggi/openssl-osx-ca#readme) and compile against Homebrew's OpenSSL:
 
-      ./configure --with-openssl-dir=`brew --prefix openssl`
+        ./configure --with-openssl-dir=`brew --prefix openssl`
 
 ## Install 1.9.3
 
