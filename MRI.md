@@ -56,10 +56,6 @@ MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the st
     sudo make install
 
 * **Note:** OSX users must first [update their OpenSSL CA cert bundle](https://github.com/raggi/openssl-osx-ca#readme).
-* **Note:** MRI 2.0.0 ships with RubyGems 2.0.0, which is incompatible with [Bundler] < 1.3.0. You must
-  install the 1.3.0 or higher:
-
-        $ gem install bundler -v 1.3.0
 
 ## Install 1.9.3
 
