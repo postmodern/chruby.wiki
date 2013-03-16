@@ -1,4 +1,4 @@
-[Rubinius] is an alternate Ruby implementation, built on [LLVM] and backed by [RubySpec].
+[Rubinius] is a Ruby implementation, built on [LLVM] and backed by [RubySpec].
 
 ## Requirements
 
