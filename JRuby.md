@@ -1,4 +1,4 @@
-[JRuby] is an alternate Ruby implementation using the [Java Virtual Machine (JVM)][JVM]
+[JRuby] is a Ruby implementation using the [Java Virtual Machine (JVM)][JVM]
 
 ## Requirements
 
