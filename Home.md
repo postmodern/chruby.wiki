@@ -1,6 +1,6 @@
 ## Installing Rubies
 
-* [[MRI]]
+* [[Ruby]]
 * [[JRuby]]
 * [[Rubinius]]
 
