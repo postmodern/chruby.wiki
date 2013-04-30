@@ -1,4 +1,4 @@
-MRI, short for Matz's Ruby Implementation, is the defacto [Ruby] and sets the standards for other Ruby implementations.
+Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the standards for other Ruby implementations.
 
 ## Requirements
 
