@@ -46,10 +46,10 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
 
 ## Install 2.0.0
 
-    wget http://ftp.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p0.tar.gz
-    tar -xzvf ruby-2.0.0-p0.tar.gz
-    cd ruby-2.0.0-p0
-    ./configure --prefix=/opt/rubies/ruby-2.0.0-p0
+    wget http://ftp.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p195.tar.gz
+    tar -xzvf ruby-2.0.0-p195.tar.gz
+    cd ruby-2.0.0-p195
+    ./configure --prefix=/opt/rubies/ruby-2.0.0-p195
     make
     sudo make install
 
@@ -59,10 +59,10 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
 
 ## Install 1.9.3
 
-    wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p392.tar.gz
-    tar -xzvf ruby-1.9.3-p392.tar.gz
-    cd ruby-1.9.3-p392
-    ./configure --prefix=/opt/rubies/ruby-1.9.3-p392
+    wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p429.tar.gz
+    tar -xzvf ruby-1.9.3-p429.tar.gz
+    cd ruby-1.9.3-p429
+    ./configure --prefix=/opt/rubies/ruby-1.9.3-p429
     make
     sudo make install
 
@@ -77,6 +77,12 @@ Since [homebrew] installs all libraries into `/usr/local/Cellar/` by default, `.
                 --with-yaml-dir=`brew --prefix libyaml` \
                 --with-gdbm-dir=`brew --prefix gdbm` \
                 --with-libffi-dir=`brew --prefix libffi`
+
+Note that the configure script in the 1.9.3 and 2.0 series (at least) will spit out errors if you use these `--with-x-dir` options. At the top and the bottom of the configure output, you will see this:
+
+    configure: WARNING: unrecognized options: --with-openssl-dir, --with-readline-dir, --with-yaml-dir, --with-gdbm-dir, --with-libffi-dir
+
+However, based on the response to [this bug](https://bugs.ruby-lang.org/issues/7819) the warnings are wrong. That is, the options will actually be used and the build will be fine. (For some reason, the configure script is not being fixed, so the warnings remain.)
 
 
 [Ruby]: http://www.ruby-lang.org/
