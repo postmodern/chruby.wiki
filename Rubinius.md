@@ -54,6 +54,12 @@ update-alternatives --install /usr/bin/llvm-config llvm-config /usr/bin/llvm-con
     rake
     sudo rake install
 
+## Homebrew
+
+Since [homebrew] installs all libraries into `/usr/local/Cellar/` by default, `./configure` will not find them by default. Instead, run `./configure` with the `--with-opt-dir` option:
+
+    ./configure --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
+
 [Rubinius]: http://rubini.us/
 [LLVM]: http://llvm.org/
 [RubySpec]: http://rubyspec.org/
