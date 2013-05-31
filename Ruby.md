@@ -72,18 +72,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
 
 Since [homebrew] installs all libraries into `/usr/local/Cellar/` by default, `./configure` will not find them by default. Instead, run `./configure` with special `--with` options:
 
-    ./configure --with-openssl-dir=`brew --prefix openssl` \
-                --with-readline-dir=`brew --prefix readline` \
-                --with-yaml-dir=`brew --prefix libyaml` \
-                --with-gdbm-dir=`brew --prefix gdbm` \
-                --with-libffi-dir=`brew --prefix libffi`
-
-Note that the configure script in the 1.9.3 and 2.0 series (at least) will spit out errors if you use these `--with-x-dir` options. At the top and the bottom of the configure output, you will see this:
-
-    configure: WARNING: unrecognized options: --with-openssl-dir, --with-readline-dir, --with-yaml-dir, --with-gdbm-dir, --with-libffi-dir
-
-However, based on the response to [this bug](https://bugs.ruby-lang.org/issues/7819) the warnings are wrong. That is, the options will actually be used and the build will be fine. (For some reason, the configure script is not being fixed, so the warnings remain.)
-
+    ./configure --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
 
 [Ruby]: http://www.ruby-lang.org/
 [GCC]: http://gcc.gnu.org/
