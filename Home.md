@@ -3,6 +3,7 @@
 * [[Ruby]]
 * [[JRuby]]
 * [[Rubinius]]
+* [[MagLev]]
 
 ## Integration
 
