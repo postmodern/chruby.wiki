@@ -46,10 +46,10 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
 
 ## Install 2.0.0
 
-    wget http://ftp.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p195.tar.gz
-    tar -xzvf ruby-2.0.0-p195.tar.gz
-    cd ruby-2.0.0-p195
-    ./configure --prefix=/opt/rubies/ruby-2.0.0-p195
+    wget http://ftp.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p247.tar.gz
+    tar -xzvf ruby-2.0.0-p247.tar.gz
+    cd ruby-2.0.0-p247
+    ./configure --prefix=/opt/rubies/ruby-2.0.0-p247
     make
     sudo make install
 
