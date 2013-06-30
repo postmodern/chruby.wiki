@@ -2,13 +2,9 @@ There may be cases when a particular command ends up using the system ruby altho
 
 If this happens, refer these:
 
-##1
+## Basic Usage
 
 What `chruby` does is almost minimal when it comes to switching Rubies. It just changes the `PATH` variable depending upon the `ruby` you specify. For example, when you type `chruby ruby-2.0.0-p0` on the command-line, the `PATH` variable (`echo $PATH`) will be something similar to:
-
-**Note:** that I have the rubies installed under `~/.rubies`. If you have them installed in a different directory,
-ensure you have the `RUBIES=(/path/to/rubies/*)` directive in your `.zshrc` or `.bash_profile` and change the 
-paths here accordingly
 
     /Users/<user-name>/.gem/ruby/2.0.0/bin:
     /Users/<user-name>/.rubies/ruby-2.0.0-p247/lib/ruby/gems/2.0.0/bin:
@@ -22,9 +18,13 @@ paths here accordingly
     /usr/local/bin:
     /opt/X11/bin
 
+**Note:** that I have the rubies installed under `~/.rubies`. If you have them installed in a different directory,
+ensure you have the `RUBIES=(/path/to/rubies/*)` directive in your `.zshrc` or `.bash_profile` and change the 
+paths here accordingly
+
 You can see that `chruby` has added the correct `ruby` to the beginning of the `PATH` and this is important. If your `PATH` variable has extraneous directories listed out or if you have any shell commands/settings that set extra directory names to your `PATH`, then some ruby executables might act weird. So, ensure that the `PATH` has the correct settings.
 
-##2
+## GEM_HOME / GEM_PATH
 
 Check the output of `gem env`
 
@@ -56,7 +56,7 @@ RubyGems Environment:
 The Gem paths and Ruby paths should be correctly set as per the `ruby` you specify. ( Actually, this _is_ what `chruby` does — correctly sets the paths. But sometimes, due to incomplete removal of older managers like `rvm` or `rbenv`, you might face some issues. )
 
 
-##3 
+## rbenv
 
 If you've used `rbenv`, ensure that you cleaned up the installation well. Make sure you don't have extra `rbenv` instantiations in your `.zshrc` and/or `.bash_profile`. If you want to use the rubies installed via `rbenv` (`ruby-build`), you can still do it with `chruby` without removing them. All you need to do is set the `RUBIES` directive to point to `~/.rbenv/version/*` and then, remove the Rbenv initialization options
 
@@ -68,7 +68,7 @@ export PATH="$HOME/.rbenv/bin:$PATH"
 should be removed.
 
 
-##4 
+## PATH
 
 If any of the ruby executables are using a different ruby than what you've specified, the most common reason is that, in your current `PATH`, the wrong executable is found first.
 
