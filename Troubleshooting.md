@@ -4,25 +4,23 @@ If this happens, refer these:
 
 ##1
 
-What `chruby` does is almost minimal when it comes to switching Rubies. It just changes the `PATH` variable depending upon the `ruby` you specify. For example, when you type `chruby ruby 2.0.0-p0` on the command-line, the `PATH` variable (`echo $PATH`) will be something similar to:
+What `chruby` does is almost minimal when it comes to switching Rubies. It just changes the `PATH` variable depending upon the `ruby` you specify. For example, when you type `chruby ruby-2.0.0-p0` on the command-line, the `PATH` variable (`echo $PATH`) will be something similar to:
 
-```
-( Note that I have the rubies installed under ~/.rubies. If you have them installed in a different directory,
-ensure you have the RUBIES=(/path/to/rubies/*) directive in your .zshrc or .bash_profile and change the 
-paths here accordingly )
+**Note:** that I have the rubies installed under `~/.rubies`. If you have them installed in a different directory,
+ensure you have the `RUBIES=(/path/to/rubies/*)` directive in your `.zshrc` or `.bash_profile` and change the 
+paths here accordingly
 
-/Users/<user-name>/.gem/ruby/2.0.0/bin:
-/Users/<user-name>/.rubies/ruby-2.0.0-p247/lib/ruby/gems/2.0.0/bin:
-/Users/<user-name>/.rubies/ruby-2.0.0-p247/bin:
-/usr/local/homebrew/bin:
-/usr/local/homebrew/sbin:
-/usr/bin:
-/bin:
-/usr/sbin:
-/sbin:
-/usr/local/bin:
-/opt/X11/bin
-```
+    /Users/<user-name>/.gem/ruby/2.0.0/bin:
+    /Users/<user-name>/.rubies/ruby-2.0.0-p247/lib/ruby/gems/2.0.0/bin:
+    /Users/<user-name>/.rubies/ruby-2.0.0-p247/bin:
+    /usr/local/homebrew/bin:
+    /usr/local/homebrew/sbin:
+    /usr/bin:
+    /bin:
+    /usr/sbin:
+    /sbin:
+    /usr/local/bin:
+    /opt/X11/bin
 
 You can see that `chruby` has added the correct `ruby` to the beginning of the `PATH` and this is important. If your `PATH` variable has extraneous directories listed out or if you have any shell commands/settings that set extra directory names to your `PATH`, then some ruby executables might act weird. So, ensure that the `PATH` has the correct settings.
 
@@ -33,7 +31,6 @@ Check the output of `gem env`
 This is the output of the command on my machine:
 
 ```
-
 RubyGems Environment:
   - RUBYGEMS VERSION: 2.0.3
   - RUBY VERSION: 2.0.0 (2013-06-27 patchlevel 247) [x86_64-darwin12.4.0]
