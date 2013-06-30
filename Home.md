@@ -1,3 +1,5 @@
+* [[Troubleshooting]]
+
 ## Installing Rubies
 
 * [[Ruby]]
