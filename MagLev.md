@@ -13,5 +13,10 @@
     sudo ln -fs maglev-irb bin/irb
     sudo mv ../MagLev-1.0.0 /opt/rubies/maglev-1.0.0
 
+* **Note:** The MagLev server process `stoned` must be started to use MagLev. To start and stop `stoned`:
+
+        maglev start
+        maglev stop
+
 [MagLev]: http://maglev.github.io
 [GemStone]: http://seaside.gemstone.com/about.html
