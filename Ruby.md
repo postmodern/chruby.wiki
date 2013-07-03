@@ -53,7 +53,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
     make
     sudo make install
 
-* **Note:** OSX users must [update their OpenSSL CA cert bundle](https://github.com/raggi/openssl-osx-ca#readme) and compile against Homebrew's OpenSSL:
+**Note:** OSX users must [update their OpenSSL CA cert bundle](https://github.com/raggi/openssl-osx-ca#readme) and compile against Homebrew's OpenSSL:
 
     ./configure --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
 
@@ -66,7 +66,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
     make
     sudo make install
 
-* **Note:** MRI 1.9.x requires [GCC] >= 4.2.
+**Note:** MRI 1.9.x requires [GCC] >= 4.2.
 
 ## Homebrew
 
