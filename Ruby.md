@@ -59,10 +59,10 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
 
 ## Install 1.9.3
 
-    wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p429.tar.gz
-    tar -xzvf ruby-1.9.3-p429.tar.gz
-    cd ruby-1.9.3-p429
-    ./configure --prefix=/opt/rubies/ruby-1.9.3-p429
+    wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p448.tar.gz
+    tar -xzvf ruby-1.9.3-p448.tar.gz
+    cd ruby-1.9.3-p448
+    ./configure --prefix=/opt/rubies/ruby-1.9.3-p448
     make
     sudo make install
 
