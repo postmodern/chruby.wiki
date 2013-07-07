@@ -32,7 +32,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
   </tr>
 
   <tr>
-    <td>Mac OS X</td>
+    <td><a href="http://www.apple.com/osx/">OS X</a></td>
     <td>
       <ol>
         <li>Install <a href="https://developer.apple.com/downloads/index.action">Command Line Tools</a></li>
