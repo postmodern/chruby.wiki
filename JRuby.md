@@ -23,6 +23,13 @@
   </tr>
 
   <tr>
+    <td><a href="https://www.archlinux.org/">Arch Linux</a></td>
+    <td>
+      <pre><code>sudo pacman -S jdk7-openjdk</code></pre>
+    </td>
+  </tr>
+
+  <tr>
     <td>Mac OS X</td>
     <td>Install <a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html">Oracle JDK</a></td>
   </tr>
