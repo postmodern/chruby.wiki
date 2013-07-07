@@ -34,7 +34,7 @@ update-alternatives --install /usr/bin/llvm-config llvm-config /usr/bin/llvm-con
   </tr>
 
   <tr>
-    <td>Mac OS X</td>
+    <td><a href="http://www.apple.com/osx/">OS X</a></td>
     <td>
       <ol>
         <li>Install <a href="https://developer.apple.com/downloads/index.action">Command Line Tools</a></li>
