@@ -30,7 +30,7 @@
   </tr>
 
   <tr>
-    <td>Mac OS X</td>
+    <td><a href="http://www.apple.com/osx/">OS X</a></td>
     <td>Install <a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html">Oracle JDK</a></td>
   </tr>
 </table>
