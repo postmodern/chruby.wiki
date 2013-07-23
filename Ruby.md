@@ -11,14 +11,14 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
   <tr>
     <td><a href="http://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
     <td>
-      <pre><code>sudo apt-get install -y build-essential libffi-dev libgdbm-dev /<br>  libncurses5-dev libreadline-dev libssl-dev libyaml-dev zlib1g-dev</code></pre>
+      <pre><code>sudo apt-get install -y build-essential libffi-dev libgdbm-dev \<br>  libncurses5-dev libreadline-dev libssl-dev libyaml-dev zlib1g-dev</code></pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="http://www.redhat.com/">RedHat</a> / <a href="http://fedoraproject.org/">Fedora</a></td>
     <td>
-      <pre><code>sudo yum install -y gcc automake gdbm-devel libffi-devel libyaml-devel /<br>  openssl-devel ncurses-devel readline-devel zlib-devel</code></pre>
+      <pre><code>sudo yum install -y gcc automake gdbm-devel libffi-devel libyaml-devel \<br>  openssl-devel ncurses-devel readline-devel zlib-devel</code></pre>
     </td>
   </tr>
 
