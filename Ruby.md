@@ -35,11 +35,12 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
     <td><a href="http://www.apple.com/osx/">OS X</a></td>
     <td>
       <ol>
-        <li>Install <a href="https://developer.apple.com/downloads/index.action">Command Line Tools</a></li>
         <li>Install <a href="http://mxcl.github.com/homebrew/">Homebrew</a></li>
-        <li>Install packages:</li>
+        <li>Install a compiler unless you already have XCode Command Line Tools:</li>
+        <pre><code>brew tap homebrew/dupes && brew install apple-gcc42</code></pre>
+        <li>Install Ruby dependencies:</li>
+        <pre><code>brew install openssl readline libyaml gdbm libffi</code></pre>
       </ol>
-      <pre><code>brew install openssl readline libyaml gdbm libffi</code></pre>
     </td>
   </tr>
 </table>
