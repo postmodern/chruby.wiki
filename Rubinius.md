@@ -36,11 +36,11 @@ update-alternatives --install /usr/bin/llvm-config llvm-config /usr/bin/llvm-con
   <tr>
     <td><a href="http://www.apple.com/osx/">OS X</a></td>
     <td>
-      <ol>
-        <li>Install <a href="https://developer.apple.com/downloads/index.action">Command Line Tools</a></li>
+      <ul>
         <li>Install <a href="http://mxcl.github.com/homebrew/">Homebrew</a></li>
-        <li><pre><code>brew install libyaml gdbm</code></pre></li>
-      </ol>
+        <li>Install <a href="https://github.com/kennethreitz/osx-gcc-installer#readme">Command Line Tools</a>
+      </ul>
+      <pre><code>brew install libyaml gdbm</code></pre>
     </td>
   </tr>
 </table>
