@@ -11,23 +11,21 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
   <tr>
     <td><a href="http://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
     <td>
-      <pre><code>sudo apt-get install -y build-essential zlib1g-dev libyaml-dev libssl-dev libgdbm-dev \ 
-     libreadline-dev libncurses5-dev libffi-dev</code></pre>
+      <pre><code>sudo apt-get install -y build-essential libffi-dev libgdbm-dev /<br>  libncurses5-dev libreadline-dev libssl-dev libyaml-dev zlib1g-dev</code></pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="http://www.redhat.com/">RedHat</a> / <a href="http://fedoraproject.org/">Fedora</a></td>
     <td>
-      <pre><code>sudo yum install -y gcc automake zlib-devel libyaml-devel openssl-devel gdbm-devel \
-     readline-devel ncurses-devel libffi-devel</code></pre>
+      <pre><code>sudo yum install -y gcc automake gdbm-devel libffi-devel libyaml-devel /<br>  openssl-devel ncurses-devel readline-devel zlib-devel</code></pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="https://www.archlinux.org">Arch Linux</a></td>
     <td>
-      <pre><code>sudo pacman -S base-devel libffi zlib libyaml openssl</code></pre>
+      <pre><code>sudo pacman -S base-devel libffi libyaml openssl zlib</code></pre>
     </td>
   </tr>
 
@@ -38,7 +36,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
         <li>Install <a href="http://mxcl.github.com/homebrew/">Homebrew</a></li>
         <li>Install <a href="https://github.com/kennethreitz/osx-gcc-installer#readme">Command Line Tools</a>
       </ul>
-      <pre><code>brew install openssl readline libyaml gdbm libffi</code></pre>
+      <pre><code>brew install gdbm libffi libyaml openssl readline</code></pre>
     </td>
   </tr>
 </table>
