@@ -9,7 +9,7 @@
 
 ## Integration
 
-* [[Sublime]]
+* [[Sublime Text]]
 * [[Cron]]
 * [[Capistrano]]
 * [Emacs](https://github.com/arnebrasseur/chruby.el#readme)
