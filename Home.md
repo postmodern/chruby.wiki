@@ -9,6 +9,7 @@
 
 ## Integration
 
+* [[TextMate]]
 * [[Sublime Text]]
 * [[Cron]]
 * [[Capistrano]]
