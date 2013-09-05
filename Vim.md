@@ -1,8 +1,15 @@
+## For Bash
+
 In order to use chruby from the `!sh` shell, you need to change vim's shell:
 
     set shell=$SHELL\ -l
 
 This will cause vim to spawn a login shell, which will load chruby.
+
+## For Zsh
+
+You'll probably need to `sudo mv /etc/{zshenv,zprofile}` to ensure the `PATH` is set correctly.
+([More info](https://github.com/postmodern/chruby/issues/196#issuecomment-23826171)).
 
 ## Auto-Switching
 
