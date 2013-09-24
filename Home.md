@@ -17,3 +17,4 @@
 * [RubyMine](http://youtrack.jetbrains.com/issue/RUBY-14086) (WIP)
 * [[Pow]]
 * [[Vim]]
+* [[Init.d]]
