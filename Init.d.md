@@ -27,7 +27,8 @@ DAEMON_ARGS="some:rake:task"
 
 case "$1" in
   start)
-  start-stop-daemon --start --quiet --pidfile $PID_FILE --exec $DAEMON -c $DEPLOY_USER --background -m -d $ROOT -- $DAEMON_ARGS > $LOG_FILE
+  start-stop-daemon --start --quiet --pidfile $PID_FILE --exec $DAEMON -c $DEPLOY_USER \
+    --background -m -d $ROOT -- $DAEMON_ARGS > $LOG_FILE 2>&1
 
 # etc.
 ```
