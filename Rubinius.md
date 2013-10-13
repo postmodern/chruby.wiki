@@ -9,24 +9,16 @@
   </tr>
 
   <tr>
-    <td><a href="http://www.debian.org/">Debian</a></td>
+    <td><a href="http://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
     <td>
-      <pre><code>sudo apt-get install -y automake bison flex g++ gcc libgdbm-dev libncurses5-dev \<br>    libreadline-dev libssl-dev libyaml-dev rake ruby-dev zlib1g-dev</code></pre>
-    </td>
-  </tr>
-
-  <tr>
-    <td><a href="http://www.ubuntu.com/">Ubuntu</a></td>
-    <td>
-      <pre><code>sudo apt-get install -y automake bison flex g++ gcc libgdbm-dev libncurses5-dev \<br>    libreadline-dev libssl-dev libyaml-dev llvm-3.0-dev rake ruby-dev zlib1g-dev
-update-alternatives --install /usr/bin/llvm-config llvm-config /usr/bin/llvm-config-3.0 30</code></pre>
+      <pre><code>sudo apt-get install -y git gcc g++ automake flex bison ruby-dev rubygems llvm-dev zlib1g-dev libyaml-dev libssl-dev libgdbm-dev libreadline-dev libncurses5-dev</code></pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="http://www.redhat.com/">RedHat</a> / <a href="http://fedoraproject.org/">Fedora</a></td>
     <td>
-      <pre><code>sudo yum install -y automake bison gcc gcc-c++ gdbm-devel flex libyaml-devel llvm-devel \<br>    ncurses-devel openssl-devel readline-devel ruby-devel rubygems rubygem-rake zlib-devel</code></pre>
+      <pre><code>sudo yum install -y git gcc gcc-c++ automake flex bison ruby-devel rubygems llvm-devel zlib-devel libyaml-devel openssl-devel gdbm-devel readline-devel ncurses-devel</code></pre>
     </td>
   </tr>
 
@@ -37,18 +29,19 @@ update-alternatives --install /usr/bin/llvm-config llvm-config /usr/bin/llvm-con
         <li>Install <a href="http://mxcl.github.com/homebrew/">Homebrew</a></li>
         <li>Install <a href="https://github.com/kennethreitz/osx-gcc-installer#readme">Command Line Tools</a>
       </ul>
-      <pre><code>brew install gdbm libyaml</code></pre>
+      <pre><code>brew install git openssl readline libyaml gdbm</code></pre>
     </td>
   </tr>
 </table>
 
 ## Installation
 
-    wget -O rubinius-release-2.0.0-rc1.tar.gz https://github.com/rubinius/rubinius/archive/release-2.0.0-rc1.tar.gz
-    tar -xzvf rubinius-release-2.0.0-rc1.tar.gz
-    cd rubinius-release-2.0.0-rc1
-    ./configure --prefix=/opt/rubies/rubinius-2.0.0-rc1
-    rake
+    wget -O rubinius-release-2.0.0.tar.bz2 http://releases.rubini.us/rubinius-2.0.0.tar.bz2
+    tar -xzvf rubinius-2.0.0.tar.bz2
+    cd rubinius-2.0.0
+    bundle install
+    ./configure --prefix=/opt/rubies/rubinius-2.0.0
+    rake build
     sudo rake install
 
 ## Homebrew
