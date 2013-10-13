@@ -12,6 +12,7 @@
     <td><a href="http://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
     <td>
       <pre><code>sudo apt-get install -y git gcc g++ automake flex bison ruby-dev rubygems llvm-dev zlib1g-dev libyaml-dev libssl-dev libgdbm-dev libreadline-dev libncurses5-dev</code></pre>
+      <p><strong>Note:</strong> on older Ubuntu systems, install the <kbd>ruby1.9.1-dev</kbd> package instead of <kbd>ruby-dev</kbd>.</p>
     </td>
   </tr>
 
