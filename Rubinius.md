@@ -11,7 +11,7 @@
   <tr>
     <td><a href="http://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
     <td>
-      <pre><code>sudo apt-get install -y git gcc g++ automake flex bison ruby1.9.1-dev rubygems llvm-dev zlib1g-dev libyaml-dev libssl-dev libgdbm-dev libreadline-dev libncurses5-dev</code></pre>
+      <pre><code>sudo apt-get install -y git gcc g++ automake flex bison ruby1.9.1-dev llvm-dev zlib1g-dev libyaml-dev libssl-dev libgdbm-dev libreadline-dev libncurses5-dev</code></pre>
     </td>
   </tr>
 
