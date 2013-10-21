@@ -1,6 +1,6 @@
 chruby can be used to switch Rubies for specific cron jobs.
 
-**Note:** `chruby-exec` _must_ be accessible via `PATH`, `SHELL` _must_ be set and chruby _must_ be loaded by the shell.
+**Note:** `chruby-exec` **must** be accessible via `PATH`, `SHELL` **must** be set and chruby **must** be loaded by the shell.
 
 ### /etc/crontab
 
