@@ -27,7 +27,7 @@
     <td>
       <ul>
         <li>Install <a href="http://mxcl.github.com/homebrew/">Homebrew</a></li>
-        <li>Install <a href="https://github.com/kennethreitz/osx-gcc-installer#readme">Command Line Tools</a>
+        <li>Install <a href="https://github.com/kennethreitz/osx-gcc-installer#readme">Command Line Tools</a> or latest <a href="https://itunes.apple.com/us/app/xcode/id497799835">Xcode</a>
       </ul>
       <pre><code>brew install git openssl readline libyaml gdbm</code></pre>
     </td>
