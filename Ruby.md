@@ -33,8 +33,8 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
     <td><a href="http://www.apple.com/osx/">OS X</a></td>
     <td>
       <ul>
-        <li>Install <a href="http://mxcl.github.com/homebrew/">Homebrew</a></li>
-        <li>Install <a href="https://github.com/kennethreitz/osx-gcc-installer#readme">Command Line Tools</a>
+        <li>Install <a href="http://brew.sh/">Homebrew</a></li>
+        <li>Install <a href="https://github.com/kennethreitz/osx-gcc-installer#readme">Command Line Tools</a> or <a href="https://itunes.apple.com/us/app/xcode/id497799835">Xcode</a>.
       </ul>
       <pre><code>brew install gdbm libffi libyaml openssl readline</code></pre>
     </td>
@@ -73,5 +73,5 @@ Since [homebrew] installs all libraries into `/usr/local/Cellar/` by default, `.
 
 [Ruby]: http://www.ruby-lang.org/
 [GCC]: http://gcc.gnu.org/
-[homebrew]: http://mxcl.github.com/homebrew/
+[homebrew]: http://brew.sh/
 [Bundler]: http://gembundler.com/
