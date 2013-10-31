@@ -63,7 +63,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
     make
     sudo make install
 
-**Note:** MRI 1.9.x requires [GCC] >= 4.2.
+**Note:** MRI 1.9.x requires [GCC] >= 4.2 and MRI 1.9.x on OS X Mavericks requires [GCC] 4.4-4.8.
 
 ## Homebrew
 
