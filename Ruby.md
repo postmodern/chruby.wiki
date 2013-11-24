@@ -50,7 +50,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
     make
     sudo make install
 
-**Note:** OSX users must [update their OpenSSL CA cert bundle](https://github.com/raggi/openssl-osx-ca#readme) and compile against Homebrew's OpenSSL:
+**Note:** OS X users must [update their OpenSSL CA cert bundle](https://github.com/raggi/openssl-osx-ca#readme) and compile against Homebrew's OpenSSL:
 
     wget http://cache.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p353.tar.bz2
     tar -xzvf ruby-2.0.0-p353.tar.bz2
@@ -68,7 +68,18 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
     make
     sudo make install
 
-**Note:** MRI 1.9.x requires [GCC] >= 4.2 and MRI 1.9.x on OS X Mavericks requires [GCC] 4.4-4.8.
+**Note:** MRI 1.9.x requires [GCC] >= 4.2.
+
+**Note:** OS X Mavericks requires [GCC] 4.4-4.8 to build:
+
+    brew tap homebrew/versions
+    brew install gcc48
+    wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p484.tar.gz
+    tar -xzvf ruby-1.9.3-p484.tar.gz
+    cd ruby-1.9.3-p484
+    CC=/usr/local/bin/gcc-4.8 ./configure --prefix="$HOME/.rubies/ruby-1.9.3-p484" --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
+    make
+    sudo make install
 
 ## Homebrew
 
