@@ -44,7 +44,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
 ## Install 2.0.0
 
     wget http://cache.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p353.tar.bz2
-    tar -xzvf ruby-2.0.0-p353.tar.bz2
+    tar -xjvf ruby-2.0.0-p353.tar.bz2
     cd ruby-2.0.0-p353
     ./configure --prefix=/opt/rubies/ruby-2.0.0-p353
     make
@@ -53,7 +53,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
 **Note:** OS X users must [update their OpenSSL CA cert bundle](https://github.com/raggi/openssl-osx-ca#readme) and compile against Homebrew's OpenSSL:
 
     wget http://cache.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p353.tar.bz2
-    tar -xzvf ruby-2.0.0-p353.tar.bz2
+    tar -xjvf ruby-2.0.0-p353.tar.bz2
     cd ruby-2.0.0-p353
     ./configure --prefix="$HOME/.rubies/ruby-2.0.0-p353" --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
     make
