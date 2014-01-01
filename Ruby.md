@@ -50,7 +50,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
     make
     sudo make install
 
-**Note:** OS X users must [update their OpenSSL CA cert bundle](https://github.com/raggi/openssl-osx-ca#readme) and compile against Homebrew's OpenSSL:
+**Note:** OS X users must [update their OpenSSL CA cert bundle](https://github.com/raggi/openssl-osx-ca#readme) and properly set `./configure --with-opt-dir` to compile against Homebrew's libraries:
 
     wget http://cache.ruby-lang.org/pub/ruby/2.1/ruby-2.1.0.tar.bz2
     tar -xjvf ruby-2.1.0.tar.bz2
@@ -61,6 +61,8 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
 
 ## Install 1.9.3
 
+**Note:** MRI 1.9.x requires [GCC] >= 4.2.
+
     wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p484.tar.gz
     tar -xzvf ruby-1.9.3-p484.tar.gz
     cd ruby-1.9.3-p484
@@ -68,9 +70,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
     make
     sudo make install
 
-**Note:** MRI 1.9.x requires [GCC] >= 4.2.
-
-**Note:** OS X Mavericks requires [GCC] 4.4-4.8 to build:
+**Note:** OS X Mavericks requires [GCC] 4.4-4.8 to build MRI 1.9.x, and for `./configure --with-opt-dir` to point at Homebrew's libraries:
 
     brew tap homebrew/versions
     brew install gcc48
@@ -81,13 +81,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
     make
     sudo make install
 
-## Homebrew
-
-Since [homebrew] installs all libraries into `/usr/local/Cellar/` by default, `./configure` will not find them by default. Instead, run `./configure` with the `--with-opt-dir` option:
-
-    ./configure --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
-
 [Ruby]: http://www.ruby-lang.org/
 [GCC]: http://gcc.gnu.org/
-[homebrew]: http://brew.sh/
+[Homebrew]: http://brew.sh/
 [Bundler]: http://gembundler.com/
