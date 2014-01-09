@@ -27,3 +27,26 @@ I needed an rvm-style 'after-use' hook to tweak the path after switching rubies.
         old_chruby $*                                                                                                              
         your_after_use_hook_code_here..                              
     }
+
+The following worked for [me](https://github.com/swrobel) in ZSH 5.x:
+
+```bash
+source /usr/local/opt/chruby/share/chruby/chruby.sh
+source /usr/local/opt/chruby/share/chruby/auto.sh
+
+save_function()
+{
+  local ORIG_FUNC="$(declare -f $1)"
+  local NEWNAME_FUNC="$2${ORIG_FUNC#$1}"
+  eval "$NEWNAME_FUNC"
+}
+
+save_function chruby old_chruby
+
+chruby() {
+  old_chruby $*
+  PATH=./bin:$PATH
+}
+
+chruby ruby-2.0
+```
