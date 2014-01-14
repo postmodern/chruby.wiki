@@ -28,6 +28,7 @@ I needed an rvm-style 'after-use' hook to tweak the path after switching rubies.
         your_after_use_hook_code_here..                              
     }
 
+## ZSH 5.x
 The following worked for [me](https://github.com/swrobel) in ZSH 5.x:
 
 ```bash
