@@ -43,6 +43,8 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
 
 ## Install 2.1.0
 
+**Note:** MRI 2.1.0 requires [OpenSSL] >= 1.0.1.
+
     wget http://cache.ruby-lang.org/pub/ruby/2.1/ruby-2.1.0.tar.bz2
     tar -xjvf ruby-2.1.0.tar.bz2
     cd ruby-2.1.0
@@ -83,5 +85,6 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
 
 [Ruby]: http://www.ruby-lang.org/
 [GCC]: http://gcc.gnu.org/
+[OpenSSL]: https://www.openssl.org/
 [Homebrew]: http://brew.sh/
 [Bundler]: http://gembundler.com/
