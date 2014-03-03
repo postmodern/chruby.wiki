@@ -41,26 +41,6 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
   </tr>
 </table>
 
-## Install 2.1.1
-
-**Note:** MRI 2.1.1 requires [OpenSSL] >= 1.0.1.
-
-    wget http://cache.ruby-lang.org/pub/ruby/2.1/ruby-2.1.1.tar.bz2
-    tar -xjvf ruby-2.1.1.tar.bz2
-    cd ruby-2.1.1
-    ./configure --prefix=/opt/rubies/ruby-2.1.1
-    make
-    sudo make install
-
-**Note:** OS X users must [update their OpenSSL CA cert bundle](https://github.com/raggi/openssl-osx-ca#readme) and properly set `./configure --with-opt-dir` to compile against Homebrew's libraries:
-
-    wget http://cache.ruby-lang.org/pub/ruby/2.1/ruby-2.1.1.tar.bz2
-    tar -xjvf ruby-2.1.1.tar.bz2
-    cd ruby-2.1.1
-    ./configure --prefix="$HOME/.rubies/ruby-2.1.1" --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
-    make
-    sudo make install
-
 ## Install 1.9.3
 
 **Note:** MRI 1.9.x requires [GCC] >= 4.2.
@@ -80,6 +60,26 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
     tar -xzvf ruby-1.9.3-p545.tar.gz
     cd ruby-1.9.3-p545
     CC=/usr/local/bin/gcc-4.8 ./configure --prefix="$HOME/.rubies/ruby-1.9.3-p545" --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
+    make
+    sudo make install
+
+## Install 2.1.1
+
+**Note:** MRI 2.1.1 requires [OpenSSL] >= 1.0.1.
+
+    wget http://cache.ruby-lang.org/pub/ruby/2.1/ruby-2.1.1.tar.bz2
+    tar -xjvf ruby-2.1.1.tar.bz2
+    cd ruby-2.1.1
+    ./configure --prefix=/opt/rubies/ruby-2.1.1
+    make
+    sudo make install
+
+**Note:** OS X users must [update their OpenSSL CA cert bundle](https://github.com/raggi/openssl-osx-ca#readme) and properly set `./configure --with-opt-dir` to compile against Homebrew's libraries:
+
+    wget http://cache.ruby-lang.org/pub/ruby/2.1/ruby-2.1.1.tar.bz2
+    tar -xjvf ruby-2.1.1.tar.bz2
+    cd ruby-2.1.1
+    ./configure --prefix="$HOME/.rubies/ruby-2.1.1" --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
     make
     sudo make install
 
