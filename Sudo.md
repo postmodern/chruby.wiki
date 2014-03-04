@@ -7,7 +7,7 @@ Or, you can obtain a root prompt first using `sudo -s`, then switch Ruby, then r
     # Obtain root prompt
     sudo -s
     # Initialize chruby and switch Ruby
-    source /usr/local/share/chruby.sh
+    source /usr/local/share/chruby/chruby.sh
     chruby ruby-1.9.3-p448
     # Run the command we wanted
     rake --version
