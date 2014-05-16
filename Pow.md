@@ -3,12 +3,16 @@ or system-wide.
 
 ## System wide
 
-To set a default Ruby for all pow apps, puts the following in
+To set a default Ruby for all pow apps, put the following in
 `~/.powconfig`.
 
 ### ~/.powconfig
 
     source /etc/profile.d/chruby.sh
+
+or, if you installed chruby with homebrew:
+
+    source /usr/local/share/chruby/chruby.sh
 
 ## Per app
 
