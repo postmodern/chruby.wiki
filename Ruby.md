@@ -45,10 +45,10 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
 
 **Note:** MRI 1.9.x requires [GCC] >= 4.2.
 
-    wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p545.tar.gz
-    tar -xzvf ruby-1.9.3-p545.tar.gz
-    cd ruby-1.9.3-p545
-    ./configure --prefix=/opt/rubies/ruby-1.9.3-p545
+    wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p547.tar.gz
+    tar -xzvf ruby-1.9.3-p547.tar.gz
+    cd ruby-1.9.3-p547
+    ./configure --prefix=/opt/rubies/ruby-1.9.3-p547
     make
     sudo make install
 
@@ -56,10 +56,10 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
 
     brew tap homebrew/versions
     brew install gcc48
-    wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p545.tar.gz
-    tar -xzvf ruby-1.9.3-p545.tar.gz
-    cd ruby-1.9.3-p545
-    CC=/usr/local/bin/gcc-4.8 ./configure --prefix="$HOME/.rubies/ruby-1.9.3-p545" --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
+    wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p547.tar.gz
+    tar -xzvf ruby-1.9.3-p547.tar.gz
+    cd ruby-1.9.3-p547
+    CC=/usr/local/bin/gcc-4.8 ./configure --prefix="$HOME/.rubies/ruby-1.9.3-p547" --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
     make
     sudo make install
 
