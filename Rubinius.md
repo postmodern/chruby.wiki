@@ -18,7 +18,7 @@
   <tr>
     <td><a href="http://www.redhat.com/">RedHat</a> / <a href="http://fedoraproject.org/">Fedora</a></td>
     <td>
-      <pre><code>sudo yum install -y git gcc gcc-c++ automake flex bison ruby-devel rubygems llvm-devel zlib-devel libyaml-devel openssl-devel gdbm-devel readline-devel ncurses-devel</code></pre>
+      <pre><code>sudo yum install -y git gcc gcc-c++ automake flex bison ruby-devel rubygems llvm-static llvm-devel zlib-devel libyaml-devel openssl-devel gdbm-devel readline-devel ncurses-devel</code></pre>
     </td>
   </tr>
 
