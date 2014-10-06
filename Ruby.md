@@ -78,7 +78,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
 
     wget http://cache.ruby-lang.org/pub/ruby/2.1/ruby-2.1.3.tar.bz2
     tar -xjvf ruby-2.1.3.tar.bz2
-    cd ruby-2.1.2
+    cd ruby-2.1.3
     ./configure --prefix="$HOME/.rubies/ruby-2.1.3" --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
     make
     sudo make install
