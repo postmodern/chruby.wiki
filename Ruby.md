@@ -45,10 +45,10 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
 
 **Note:** MRI 1.9.x requires [GCC] >= 4.2.
 
-    wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p550.tar.gz
-    tar -xzvf ruby-1.9.3-p550.tar.gz
-    cd ruby-1.9.3-p550
-    ./configure --prefix=/opt/rubies/ruby-1.9.3-p550
+    wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p551.tar.gz
+    tar -xzvf ruby-1.9.3-p551.tar.gz
+    cd ruby-1.9.3-p551
+    ./configure --prefix=/opt/rubies/ruby-1.9.3-p551
     make
     sudo make install
 
@@ -56,30 +56,30 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
 
     brew tap homebrew/versions
     brew install gcc49
-    wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p550.tar.gz
-    tar -xzvf ruby-1.9.3-p550.tar.gz
-    cd ruby-1.9.3-p550
-    CC=/usr/local/bin/gcc-4.9 ./configure --prefix="$HOME/.rubies/ruby-1.9.3-p550" --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
+    wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.3-p551.tar.gz
+    tar -xzvf ruby-1.9.3-p551.tar.gz
+    cd ruby-1.9.3-p551
+    CC=/usr/local/bin/gcc-4.9 ./configure --prefix="$HOME/.rubies/ruby-1.9.3-p551" --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
     make
     sudo make install
 
-## Install 2.1.4
+## Install 2.1.5
 
-**Note:** MRI 2.1.4 requires [OpenSSL] >= 1.0.1.
+**Note:** MRI 2.1.5 requires [OpenSSL] >= 1.0.1.
 
-    wget http://cache.ruby-lang.org/pub/ruby/2.1/ruby-2.1.4.tar.bz2
-    tar -xjvf ruby-2.1.4.tar.bz2
-    cd ruby-2.1.4
-    ./configure --prefix=/opt/rubies/ruby-2.1.4
+    wget http://cache.ruby-lang.org/pub/ruby/2.1/ruby-2.1.5.tar.bz2
+    tar -xjvf ruby-2.1.5.tar.bz2
+    cd ruby-2.1.5
+    ./configure --prefix=/opt/rubies/ruby-2.1.5
     make
     sudo make install
 
 **Note:** OS X users must [update their OpenSSL CA cert bundle](https://github.com/raggi/openssl-osx-ca#readme) and properly set `./configure --with-opt-dir` to compile against Homebrew's libraries:
 
-    wget http://cache.ruby-lang.org/pub/ruby/2.1/ruby-2.1.4.tar.bz2
-    tar -xjvf ruby-2.1.4.tar.bz2
-    cd ruby-2.1.4
-    ./configure --prefix="$HOME/.rubies/ruby-2.1.4" --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
+    wget http://cache.ruby-lang.org/pub/ruby/2.1/ruby-2.1.5.tar.bz2
+    tar -xjvf ruby-2.1.5.tar.bz2
+    cd ruby-2.1.5
+    ./configure --prefix="$HOME/.rubies/ruby-2.1.5" --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
     make
     sudo make install
 
