@@ -21,6 +21,12 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
       <pre><code>sudo yum install -y gcc automake gdbm-devel libffi-devel libyaml-devel openssl-devel ncurses-devel readline-devel zlib-devel</code></pre>
     </td>
   </tr>
+  <tr>
+    <td><a href="https://www.opensuse.org/en/">openSUSE</a></td>
+    <td>
+      <pre>sudo zypper install gcc automake gdbm-devel libffi-devel libyaml-devel openssl-devel ncurses-devel readline-devel zlib-devel</pre>
+    </td>
+  </tr>
 
   <tr>
     <td><a href="https://www.archlinux.org">Arch Linux</a></td>
