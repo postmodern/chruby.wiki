@@ -36,6 +36,12 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
   </tr>
 
   <tr>
+    <td><a href="https://www.freebsd.org">FreeBSD</a></td>
+    <td>
+      <pre><code>sudo pkg install gdbm libffi libyaml openssl readline</code></pre>
+    </td>
+  </tr>
+  <tr>
     <td><a href="http://www.apple.com/osx/">OS X</a></td>
     <td>
       <ul>
