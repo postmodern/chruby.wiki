@@ -9,14 +9,14 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
   </tr>
 
   <tr>
-    <td><a href="http://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
+    <td><a href="https://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
     <td>
       <pre><code>sudo apt-get install -y build-essential libffi-dev libgdbm-dev libncurses5-dev libreadline-dev libssl-dev libyaml-dev zlib1g-dev</code></pre>
     </td>
   </tr>
 
   <tr>
-    <td><a href="http://www.redhat.com/">RedHat</a> / <a href="http://fedoraproject.org/">Fedora</a></td>
+    <td><a href="https://www.redhat.com/">RedHat</a> / <a href="https://getfedora.org/">Fedora</a></td>
     <td>
       <pre><code>sudo yum install -y gcc automake gdbm-devel libffi-devel libyaml-devel openssl-devel ncurses-devel readline-devel zlib-devel</code></pre>
     </td>
@@ -42,7 +42,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
     </td>
   </tr>
   <tr>
-    <td><a href="http://www.apple.com/osx/">OS X</a></td>
+    <td><a href="https://www.apple.com/osx/">OS X</a></td>
     <td>
       <ul>
         <li>Install <a href="http://brew.sh/">Homebrew</a></li>
@@ -73,8 +73,8 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
     make
     sudo make install
 
-[Ruby]: http://www.ruby-lang.org/
-[GCC]: http://gcc.gnu.org/
+[Ruby]: https://www.ruby-lang.org/
+[GCC]: https://gcc.gnu.org/
 [OpenSSL]: https://www.openssl.org/
 [Homebrew]: http://brew.sh/
 [Bundler]: http://gembundler.com/
