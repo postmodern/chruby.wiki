@@ -55,7 +55,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
 
 ## Installation
 
-**Note:** MRI 2.1.5 requires [OpenSSL] >= 1.0.1.
+**Note:** MRI requires [OpenSSL] >= 1.0.1.
 
     wget http://cache.ruby-lang.org/pub/ruby/2.2/ruby-2.2.0.tar.bz2
     tar -xjvf ruby-2.2.0.tar.bz2
