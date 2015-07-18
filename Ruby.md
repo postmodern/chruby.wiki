@@ -21,6 +21,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
       <pre><code>sudo yum install -y gcc automake gdbm-devel libffi-devel libyaml-devel openssl-devel ncurses-devel readline-devel zlib-devel</code></pre>
     </td>
   </tr>
+
   <tr>
     <td><a href="https://www.opensuse.org/en/">openSUSE</a></td>
     <td>
@@ -41,6 +42,14 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
       <pre><code>sudo pkg install gdbm libffi libyaml openssl readline</code></pre>
     </td>
   </tr>
+
+  <tr>
+    <td><a href="https://www.netbsd.org">NetBSD</a></td>
+    <td>
+      <pre><code>sudo pkgin -y install gdbm libffi libyaml openssl readline</code></pre>
+    </td>
+  </tr>
+
   <tr>
     <td><a href="https://www.apple.com/osx/">OS X</a></td>
     <td>
