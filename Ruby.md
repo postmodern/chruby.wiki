@@ -79,7 +79,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
     cd ruby-2.2.3
     ./configure --prefix="$HOME/.rubies/ruby-2.2.3" --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
     make
-    sudo make install
+    make install
 
 [Ruby]: https://www.ruby-lang.org/
 [GCC]: https://gcc.gnu.org/
