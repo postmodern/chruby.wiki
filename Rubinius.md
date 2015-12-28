@@ -37,11 +37,11 @@
 ## Installation
 
     sudo gem install bundler
-    wget -O rubinius-release-2.8.tar.bz2 http://releases.rubini.us/rubinius-2.8.tar.bz2
-    tar -xjf rubinius-release-2.8.tar.bz2
-    cd rubinius-2.8
+    wget -O rubinius-release-2.10.tar.bz2 http://releases.rubini.us/rubinius-2.10.tar.bz2
+    tar -xjf rubinius-release-2.10.tar.bz2
+    cd rubinius-2.10
     sudo bundle install
-    ./configure --prefix=/opt/rubies/rubinius-2.8
+    ./configure --prefix=/opt/rubies/rubinius-2.10
     rake build
     sudo rake install
 
