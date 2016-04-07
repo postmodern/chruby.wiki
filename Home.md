@@ -20,3 +20,4 @@
 * [[Init.d]]
 * [[Sudo]]
 * [[Jenkins]]
+* [[Passenger]]
