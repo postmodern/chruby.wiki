@@ -11,42 +11,42 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
   <tr>
     <td><a href="https://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
     <td>
-      <pre><code>sudo apt-get install -y build-essential libffi-dev libgdbm-dev libncurses5-dev libreadline-dev libssl-dev libyaml-dev zlib1g-dev</code></pre>
+      <pre><code>sudo apt-get install -y build-essential bison zlib1g-dev libyaml-dev libssl-dev libgdbm-dev libreadline-dev libncurses5-dev libffi-dev</code></pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="https://www.redhat.com/">RedHat</a> / <a href="https://getfedora.org/">Fedora</a></td>
     <td>
-      <pre><code>sudo yum install -y gcc automake gdbm-devel libffi-devel libyaml-devel openssl-devel ncurses-devel readline-devel zlib-devel</code></pre>
+      <pre><code>sudo dnf install -y gcc automake bison zlib-devel libyaml-devel openssl-devel gdbm-devel readline-devel ncurses-devel libffi-devel</code></pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="https://www.opensuse.org/en/">openSUSE</a></td>
     <td>
-      <pre>sudo zypper install gcc automake gdbm-devel libffi-devel libyaml-devel openssl-devel ncurses-devel readline-devel zlib-devel</pre>
+      <pre>sudo zypper install gcc automake bison gdbm-devel libffi-devel libyaml-devel openssl-devel ncurses-devel readline-devel zlib-devel</pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="https://www.archlinux.org">Arch Linux</a></td>
     <td>
-      <pre><code>sudo pacman -S base-devel libffi libyaml openssl zlib</code></pre>
+      <pre><code>sudo pacman -S gcc make bison zlib ncurses openssl readline libyaml gdbm libffi</code></pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="https://www.freebsd.org">FreeBSD</a></td>
     <td>
-      <pre><code>sudo pkg install gdbm libffi libyaml openssl readline</code></pre>
+      <pre><code>sudo pkg install bison gdbm libffi libyaml openssl readline</code></pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="https://www.netbsd.org">NetBSD</a></td>
     <td>
-      <pre><code>sudo pkgin -y install gdbm libffi libyaml openssl readline</code></pre>
+      <pre><code>sudo pkgin -y install bison gdbm libffi libyaml openssl readline</code></pre>
     </td>
   </tr>
 
@@ -56,7 +56,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
       <ul>
         <li>Install <a href="http://brew.sh/">Homebrew</a></li>
       </ul>
-      <pre><code>brew install gdbm libffi libyaml openssl readline</code></pre>
+      <pre><code>brew install automake bison openssl readline libyaml gdbm libffi</code></pre>
     </td>
   </tr>
 </table>
