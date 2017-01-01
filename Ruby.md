@@ -11,28 +11,28 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
   <tr>
     <td><a href="https://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
     <td>
-      <pre><code>sudo apt-get install -y build-essential bison zlib1g-dev libyaml-dev libssl-dev libgdbm-dev libreadline-dev libncurses5-dev libffi-dev</code></pre>
+      <pre><code>sudo apt-get install -y build-essential bison zlib1g-dev libyaml-dev libssl-dev libgdbm-dev libreadline-dev libffi-dev</code></pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="https://www.redhat.com/">RedHat</a> / <a href="https://getfedora.org/">Fedora</a></td>
     <td>
-      <pre><code>sudo dnf install -y gcc automake bison zlib-devel libyaml-devel openssl-devel gdbm-devel readline-devel ncurses-devel libffi-devel</code></pre>
+      <pre><code>sudo dnf install -y gcc automake bison zlib-devel libyaml-devel openssl-devel gdbm-devel readline-devel libffi-devel</code></pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="https://www.opensuse.org/en/">openSUSE</a></td>
     <td>
-      <pre>sudo zypper install gcc automake bison gdbm-devel libffi-devel libyaml-devel openssl-devel ncurses-devel readline-devel zlib-devel</pre>
+      <pre>sudo zypper install gcc automake bison gdbm-devel libffi-devel libyaml-devel openssl-devel readline-devel zlib-devel</pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="https://www.archlinux.org">Arch Linux</a></td>
     <td>
-      <pre><code>sudo pacman -S gcc make bison zlib ncurses openssl readline libyaml gdbm libffi</code></pre>
+      <pre><code>sudo pacman -S gcc make bison zlib openssl readline libyaml gdbm libffi</code></pre>
     </td>
   </tr>
 
