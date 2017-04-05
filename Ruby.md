@@ -59,6 +59,14 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
       <pre><code>brew install automake bison openssl readline libyaml gdbm libffi</code></pre>
     </td>
   </tr>
+
+  <tr>
+    <td><a href="https://www.alpinelinux.org">Alpine Linux</a></td>
+    <td>
+      <pre><code>sudo apk add gcc g++ make linux-headers zlib-dev gdbm-dev openssl-dev readline-dev</code></pre>
+    </td>
+  </tr>
+
 </table>
 
 ## Installation
