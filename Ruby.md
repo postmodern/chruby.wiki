@@ -73,7 +73,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
 
 **Note:** MRI requires [OpenSSL] >= 1.0.1.
 
-    wget http://cache.ruby-lang.org/pub/ruby/2.4/ruby-2.4.1.tar.bz2
+    wget https://cache.ruby-lang.org/pub/ruby/2.4/ruby-2.4.1.tar.bz2
     tar -xjvf ruby-2.4.1.tar.bz2
     cd ruby-2.4.1
     ./configure --prefix=/opt/rubies/ruby-2.4.1
