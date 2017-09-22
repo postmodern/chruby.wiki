@@ -73,19 +73,19 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
 
 **Note:** MRI requires [OpenSSL] >= 1.0.1.
 
-    wget https://cache.ruby-lang.org/pub/ruby/2.4/ruby-2.4.1.tar.bz2
-    tar -xjvf ruby-2.4.1.tar.bz2
-    cd ruby-2.4.1
-    ./configure --prefix=/opt/rubies/ruby-2.4.1
+    wget https://cache.ruby-lang.org/pub/ruby/2.4/ruby-2.4.2.tar.bz2
+    tar -xjvf ruby-2.4.2.tar.bz2
+    cd ruby-2.4.2
+    ./configure --prefix=/opt/rubies/ruby-2.4.2
     make
     sudo make install
 
 **Note:** OS X users must [update their OpenSSL CA cert bundle](https://github.com/raggi/openssl-osx-ca#readme) and properly set `./configure --with-opt-dir` to compile against Homebrew's libraries:
 
-    curl --remote-name https://cache.ruby-lang.org/pub/ruby/2.4/ruby-2.4.1.tar.bz2
-    tar -xjvf ruby-2.4.1.tar.bz2
-    cd ruby-2.4.1
-    ./configure --prefix="$HOME/.rubies/ruby-2.4.1" --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
+    curl --remote-name https://cache.ruby-lang.org/pub/ruby/2.4/ruby-2.4.2.tar.bz2
+    tar -xjvf ruby-2.4.2.tar.bz2
+    cd ruby-2.4.2
+    ./configure --prefix="$HOME/.rubies/ruby-2.4.2" --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
     make
     make install
 
