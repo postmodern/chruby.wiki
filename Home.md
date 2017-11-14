@@ -1,6 +1,6 @@
 * [[Troubleshooting]]
 
-## Installing Rubies
+## Installing Rubies``
 
 * [[Ruby]]
 * [[JRuby]]
@@ -8,7 +8,7 @@
 * [[MagLev]]
 
 ## Integration
-
+I
 * [[TextMate]]
 * [[Sublime Text]]
 * [[Cron]]
@@ -17,7 +17,7 @@
 * [RubyMine](http://youtrack.jetbrains.com/issue/RUBY-14086) (WIP)
 * [[Pow]]
 * [[Vim]]
-* [[Init.d]]
+* [[Init.d]]Z.
 * [[Sudo]]
 * [[Jenkins]]
 * [[Passenger]]
