@@ -51,7 +51,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
   </tr>
 
   <tr>
-    <td><a href="https://www.apple.com/osx/">OS X</a></td>
+    <td><a href="https://www.apple.com/osx/">macOS</a></td>
     <td>
       <ul>
         <li>Install <a href="http://brew.sh/">Homebrew</a></li>
@@ -80,7 +80,7 @@ Ruby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the sta
     make
     sudo make install
 
-**Note:** OS X users must [update their OpenSSL CA cert bundle](https://github.com/raggi/openssl-osx-ca#readme) and properly set `./configure --with-opt-dir` to compile against Homebrew's libraries:
+**Note:** macOS users must [update their OpenSSL CA cert bundle](https://github.com/raggi/openssl-osx-ca#readme) and properly set `./configure --with-opt-dir` to compile against Homebrew's libraries:
 
     curl --remote-name https://cache.ruby-lang.org/pub/ruby/2.4/ruby-2.4.2.tar.bz2
     tar -xjvf ruby-2.4.2.tar.bz2
