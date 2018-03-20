@@ -30,8 +30,10 @@
   </tr>
 
   <tr>
-    <td><a href="http://www.apple.com/osx/">OS X</a></td>
-    <td>Install <a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html">Oracle JDK</a></td>
+    <td><a href="http://www.apple.com/osx/">macOS</a></td>
+    <td>
+      <pre><code>brew cask install java</code></pre>
+    </td>
   </tr>
 </table>
 
