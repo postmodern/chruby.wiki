@@ -6,6 +6,7 @@
 * [[JRuby]]
 * [[Rubinius]]
 * [[MagLev]]
+* [[TruffleRuby]]
 
 ## Integration
 
