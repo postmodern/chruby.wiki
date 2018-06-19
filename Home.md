@@ -4,9 +4,9 @@
 
 * [[Ruby]]
 * [[JRuby]]
+* [[TruffleRuby]]
 * [[Rubinius]]
 * [[MagLev]]
-* [[TruffleRuby]]
 
 ## Integration
 
