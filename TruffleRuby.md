@@ -56,7 +56,7 @@
 ### Linux
 
 ```bash
-wget https://github.com/oracle/truffleruby/releases/download/vm-1.0.0-rc2/truffleruby-1.0.0-rc2-linux-amd64.tar.gz
+curl -LO https://github.com/oracle/truffleruby/releases/download/vm-1.0.0-rc2/truffleruby-1.0.0-rc2-linux-amd64.tar.gz
 sudo tar -xzvf truffleruby-1.0.0-rc2-linux-amd64.tar.gz -C /opt/rubies/
 sudo mv /opt/rubies/truffleruby-1.0.0-rc2-linux-amd64 /opt/rubies/truffleruby-1.0.0-rc2
 /opt/rubies/truffleruby-1.0.0-rc2/lib/truffle/post_install_hook.sh
