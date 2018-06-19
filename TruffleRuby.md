@@ -37,13 +37,6 @@
   </tr>
 
   <tr>
-    <td><a href="https://www.freebsd.org">FreeBSD</a></td>
-    <td>
-      <pre><code>sudo pkg install openssl llvm-devel</code></pre>
-    </td>
-  </tr>
-
-  <tr>
     <td><a href="http://www.apple.com/osx/">macOS</a></td>
     <td>
       <pre><code>brew install openssl llvm@4</code></pre>
