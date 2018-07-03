@@ -49,20 +49,20 @@
 ### Linux
 
 ```bash
-curl -LO https://github.com/oracle/truffleruby/releases/download/vm-1.0.0-rc2/truffleruby-1.0.0-rc2-linux-amd64.tar.gz
+curl -LO https://github.com/oracle/truffleruby/releases/download/vm-1.0.0-rc3/truffleruby-1.0.0-rc3-linux-amd64.tar.gz
 sudo mkdir -p /opt/rubies/
-sudo tar -xzvf truffleruby-1.0.0-rc2-linux-amd64.tar.gz -C /opt/rubies/
-sudo mv /opt/rubies/truffleruby-1.0.0-rc2-linux-amd64 /opt/rubies/truffleruby-1.0.0-rc2
-/opt/rubies/truffleruby-1.0.0-rc2/lib/truffle/post_install_hook.sh
+sudo tar -xzvf truffleruby-1.0.0-rc3-linux-amd64.tar.gz -C /opt/rubies/
+sudo mv /opt/rubies/truffleruby-1.0.0-rc3-linux-amd64 /opt/rubies/truffleruby-1.0.0-rc3
+/opt/rubies/truffleruby-1.0.0-rc3/lib/truffle/post_install_hook.sh
 ```
 
 ### macOS
 ```bash
-curl -LO https://github.com/oracle/truffleruby/releases/download/vm-1.0.0-rc2/truffleruby-1.0.0-rc2-macos-amd64.tar.gz
+curl -LO https://github.com/oracle/truffleruby/releases/download/vm-1.0.0-rc3/truffleruby-1.0.0-rc3-macos-amd64.tar.gz
 mkdir -p ~/.rubies
-tar -xzvf truffleruby-1.0.0-rc2-macos-amd64.tar.gz -C ~/.rubies
-mv ~/.rubies/truffleruby-1.0.0-rc2-macos-amd64 ~/.rubies/truffleruby-1.0.0-rc2
-~/.rubies/truffleruby-1.0.0-rc2/lib/truffle/post_install_hook.sh
+tar -xzvf truffleruby-1.0.0-rc3-macos-amd64.tar.gz -C ~/.rubies
+mv ~/.rubies/truffleruby-1.0.0-rc3-macos-amd64 ~/.rubies/truffleruby-1.0.0-rc3
+~/.rubies/truffleruby-1.0.0-rc3/lib/truffle/post_install_hook.sh
 ```
 
 [TruffleRuby]: https://github.com/oracle/truffleruby
