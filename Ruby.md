@@ -86,7 +86,7 @@ CRuby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the st
     tar -xjvf ruby-2.5.1.tar.bz2
     cd ruby-2.5.1
     ./configure --prefix="$HOME/.rubies/ruby-2.5.1" --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
-    make
+    make -j2
     make install
 
 [Ruby]: https://www.ruby-lang.org/
