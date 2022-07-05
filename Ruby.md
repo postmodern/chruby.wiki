@@ -11,7 +11,7 @@ CRuby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the st
   <tr>
     <td><a href="https://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
     <td>
-      <pre><code>sudo apt-get install -y build-essential bison zlib1g-dev libyaml-dev libssl-dev libgdbm-dev libreadline-dev libffi-dev</code></pre>
+      <pre><code>sudo apt install -y build-essential bison zlib1g-dev libyaml-dev libssl-dev libgdbm-dev libreadline-dev libffi-dev</code></pre>
     </td>
   </tr>
 
