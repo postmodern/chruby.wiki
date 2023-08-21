@@ -71,8 +71,6 @@ CRuby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the st
 
 ## Installation
 
-**Note:** MRI requires [OpenSSL] >= 1.0.1.
-
     wget https://cache.ruby-lang.org/pub/ruby/3.2/ruby-3.2.0.tar.xz
     tar -xJvf ruby-3.2.0.tar.xz
     cd ruby-3.2.0
