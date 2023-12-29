@@ -56,7 +56,7 @@ CRuby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the st
       <ul>
         <li>Install <a href="http://brew.sh/">Homebrew</a></li>
       </ul>
-      <pre><code>brew install automake bison openssl readline libyaml gdbm libffi</code></pre>
+      <pre><code>brew install automake bison openssl@3 readline libyaml gdbm libffi</code></pre>
     </td>
   </tr>
 
@@ -71,19 +71,19 @@ CRuby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the st
 
 ## Installation
 
-    wget https://cache.ruby-lang.org/pub/ruby/3.2/ruby-3.2.0.tar.xz
-    tar -xJvf ruby-3.2.0.tar.xz
-    cd ruby-3.2.0
-    ./configure --prefix=/opt/rubies/ruby-3.2.0
+    wget https://cache.ruby-lang.org/pub/ruby/3.2/ruby-3.3.0.tar.xz
+    tar -xJvf ruby-3.3.0.tar.xz
+    cd ruby-3.3.0
+    ./configure --prefix=/opt/rubies/ruby-3.3.0
     make
     sudo make install
 
-**Note:** macOS users must [update their OpenSSL CA cert bundle](https://github.com/raggi/openssl-osx-ca#readme) and properly set `./configure --with-opt-dir` to compile against Homebrew's libraries:
+**Note:** macOS users must properly specify `./configure --with-openssl-dir=... --with-opt-dir=...` to compile Ruby against Homebrew's packages:
 
-    curl --remote-name https://cache.ruby-lang.org/pub/ruby/3.2/ruby-3.2.0.tar.xz
-    tar -xJvf ruby-3.2.0.tar.xz
-    cd ruby-3.2.0
-    ./configure --prefix="$HOME/.rubies/ruby-3.2.0" --with-opt-dir="$(brew --prefix openssl):$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm):$(brew --prefix libffi)"
+    curl --remote-name https://cache.ruby-lang.org/pub/ruby/3.2/ruby-3.3.0.tar.xz
+    tar -xJvf ruby-3.3.0.tar.xz
+    cd ruby-3.3.0
+    ./configure --prefix="$HOME/.rubies/ruby-3.3.0" --with-openssl-dir="$(brew --prefix openssl@3)" --with-opt-dir="$(brew --prefix readline):$(brew --prefix libyaml):$(brew --prefix gdbm)"
     make -j4
     make install
 
