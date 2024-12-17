@@ -80,8 +80,7 @@ CRuby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the st
 
 **Note:** macOS users must properly specify `./configure --with-openssl-dir=... --with-opt-dir=...` to compile Ruby against Homebrew's packages:
 
-    curl --remote-name https://cache.ruby-lang.org/pub/ruby/3.3/ruby-3.3.6.tar.xz
-    tar -xvf ruby-3.3.6.tar.xz
+    curl https://cache.ruby-lang.org/pub/ruby/3.3/ruby-3.3.6.tar.xz | tar -x
     cd ruby-3.3.6
     ./configure \
         --prefix="$HOME/.rubies/ruby-3.3.6" \
