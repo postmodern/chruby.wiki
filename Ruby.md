@@ -90,7 +90,7 @@ CRuby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the st
         --with-zlib-dir="$(brew --prefix zlib)" \
         --with-opt-dir="$(brew --prefix gmp):$(brew --prefix jemalloc)" \
         --with-jemalloc
-    make -j8
+    make -j
     make install
 
 [Ruby]: https://www.ruby-lang.org/
