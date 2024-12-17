@@ -56,7 +56,7 @@ CRuby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the st
       <ul>
         <li>Install <a href="http://brew.sh/">Homebrew</a></li>
       </ul>
-      <pre><code>brew install automake bison openssl@3 readline libyaml libffi</code></pre>
+      <pre><code>brew install automake bison gmp jemalloc libffi libyaml openssl@3 readline zlib</code></pre>
     </td>
   </tr>
 
@@ -81,10 +81,17 @@ CRuby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the st
 **Note:** macOS users must properly specify `./configure --with-openssl-dir=... --with-opt-dir=...` to compile Ruby against Homebrew's packages:
 
     curl --remote-name https://cache.ruby-lang.org/pub/ruby/3.3/ruby-3.3.6.tar.xz
-    tar -xJvf ruby-3.3.6.tar.xz
+    tar -xvf ruby-3.3.6.tar.xz
     cd ruby-3.3.6
-    ./configure --prefix="$HOME/.rubies/ruby-3.3.6" --with-openssl-dir="$(brew --prefix openssl@3)" --with-opt-dir="$(brew --prefix readline):$(brew --prefix libyaml)"
-    make -j4
+    ./configure \
+        --prefix="$HOME/.rubies/ruby-3.3.6" \
+        --with-libyaml-dir="$(brew --prefix libyaml)" \
+        --with-openssl-dir="$(brew --prefix openssl@3)" \
+        --with-readline-dir="$(brew --prefix readline)" \
+        --with-zlib-dir="$(brew --prefix zlib)" \
+        --with-opt-dir="$(brew --prefix gmp):$(brew --prefix jemalloc)" \
+        --with-jemalloc
+    make -j8
     make install
 
 [Ruby]: https://www.ruby-lang.org/
