@@ -84,11 +84,12 @@ CRuby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the st
     cd ruby-3.3.6
     ./configure \
         --prefix="$HOME/.rubies/ruby-3.3.6" \
+        --with-gmp-dir="$(brew --prefix gmp)" \
         --with-libyaml-dir="$(brew --prefix libyaml)" \
         --with-openssl-dir="$(brew --prefix openssl@3)" \
         --with-readline-dir="$(brew --prefix readline)" \
         --with-zlib-dir="$(brew --prefix zlib)" \
-        --with-opt-dir="$(brew --prefix gmp):$(brew --prefix jemalloc)" \
+        --with-opt-dir="$(brew --prefix jemalloc)" \
         --with-jemalloc
     make -j
     make install
