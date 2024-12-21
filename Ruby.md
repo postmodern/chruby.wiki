@@ -56,7 +56,7 @@ CRuby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the st
       <ul>
         <li>Install <a href="http://brew.sh/">Homebrew</a></li>
       </ul>
-      <pre><code>brew install automake bison gmp jemalloc libffi libyaml openssl@3 readline zlib</code></pre>
+      <pre><code>brew install bison gmp jemalloc libffi libyaml openssl@3 readline zlib</code></pre>
     </td>
   </tr>
 
