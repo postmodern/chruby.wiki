@@ -1,4 +1,4 @@
-CRuby or MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the standards for other Ruby implementations.
+CRuby, also known as MRI (Matz's Ruby Implementation), is the defacto [Ruby] and sets the standards for other Ruby implementations. CRuby can be installed with tools like [ruby-install](https://github.com/postmodern/ruby-install#readme) and [ruby-build](https://github.com/sstephenson/ruby-build#readme) or you can manually install Ruby requirements and build from source as shown below.
 
 ## Requirements
 
