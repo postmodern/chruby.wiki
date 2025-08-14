@@ -56,7 +56,7 @@ CRuby, also known as MRI (Matz's Ruby Implementation), is the defacto [Ruby] and
       <ul>
         <li>Install <a href="http://brew.sh/">Homebrew</a></li>
       </ul>
-      <pre><code>brew install bison gmp jemalloc libffi libyaml openssl readline zlib</code></pre>
+      <pre><code>brew install bison gmp libffi libyaml openssl readline zlib</code></pre>
     </td>
   </tr>
 
@@ -88,9 +88,7 @@ CRuby, also known as MRI (Matz's Ruby Implementation), is the defacto [Ruby] and
         --with-libyaml-dir="$(brew --prefix libyaml)" \
         --with-openssl-dir="$(brew --prefix openssl)" \
         --with-readline-dir="$(brew --prefix readline)" \
-        --with-zlib-dir="$(brew --prefix zlib)" \
-        --with-opt-dir="$(brew --prefix jemalloc)" \
-        --with-jemalloc
+        --with-zlib-dir="$(brew --prefix zlib)"
     make
     make install
 
