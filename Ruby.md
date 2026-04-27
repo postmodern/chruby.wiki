@@ -11,42 +11,42 @@ CRuby, also known as MRI (Matz's Ruby Implementation), is the defacto [Ruby] and
   <tr>
     <td><a href="https://www.debian.org/">Debian</a> / <a href="http://www.ubuntu.com/">Ubuntu</a></td>
     <td>
-      <pre><code>sudo apt install -y build-essential bison zlib1g-dev libyaml-dev libssl-dev libreadline-dev libffi-dev</code></pre>
+      <pre><code>sudo apt install -y build-essential bison zlib1g-dev libyaml-dev libssl-dev libffi-dev</code></pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="https://www.redhat.com/">RedHat</a> / <a href="https://getfedora.org/">Fedora</a></td>
     <td>
-      <pre><code>sudo dnf install -y gcc automake bison zlib-devel libyaml-devel openssl-devel readline-devel libffi-devel</code></pre>
+      <pre><code>sudo dnf install -y gcc automake bison zlib-devel libyaml-devel openssl-devel libffi-devel</code></pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="https://www.opensuse.org/en/">openSUSE</a></td>
     <td>
-      <pre>sudo zypper install gcc automake bison libffi-devel libyaml-devel openssl-devel readline-devel zlib-devel</pre>
+      <pre>sudo zypper install gcc automake bison libffi-devel libyaml-devel openssl-devel zlib-devel</pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="https://www.archlinux.org">Arch Linux</a></td>
     <td>
-      <pre><code>sudo pacman -S gcc make bison zlib openssl readline libyaml libffi</code></pre>
+      <pre><code>sudo pacman -S gcc make bison zlib openssl libyaml libffi</code></pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="https://www.freebsd.org">FreeBSD</a></td>
     <td>
-      <pre><code>sudo pkg install bison libffi libyaml openssl readline</code></pre>
+      <pre><code>sudo pkg install bison libffi libyaml openssl</code></pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="https://www.netbsd.org">NetBSD</a></td>
     <td>
-      <pre><code>sudo pkgin -y install bison libffi libyaml openssl readline</code></pre>
+      <pre><code>sudo pkgin -y install bison libffi libyaml openssl</code></pre>
     </td>
   </tr>
 
@@ -56,14 +56,14 @@ CRuby, also known as MRI (Matz's Ruby Implementation), is the defacto [Ruby] and
       <ul>
         <li>Install <a href="http://brew.sh/">Homebrew</a></li>
       </ul>
-      <pre><code>brew install bison gmp libffi libyaml openssl readline zlib</code></pre>
+      <pre><code>brew install bison gmp libffi libyaml openssl zlib</code></pre>
     </td>
   </tr>
 
   <tr>
     <td><a href="https://www.alpinelinux.org">Alpine Linux</a></td>
     <td>
-      <pre><code>sudo apk add gcc g++ make linux-headers zlib-dev openssl-dev readline-dev</code></pre>
+      <pre><code>sudo apk add gcc g++ make linux-headers zlib-dev openssl-dev</code></pre>
     </td>
   </tr>
 
@@ -87,7 +87,6 @@ CRuby, also known as MRI (Matz's Ruby Implementation), is the defacto [Ruby] and
         --with-gmp-dir="$(brew --prefix gmp)" \
         --with-libyaml-dir="$(brew --prefix libyaml)" \
         --with-openssl-dir="$(brew --prefix openssl)" \
-        --with-readline-dir="$(brew --prefix readline)" \
         --with-zlib-dir="$(brew --prefix zlib)"
     make
     make install
