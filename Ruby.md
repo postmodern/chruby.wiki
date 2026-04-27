@@ -71,19 +71,19 @@ CRuby, also known as MRI (Matz's Ruby Implementation), is the defacto [Ruby] and
 
 ## Installation
 
-    wget https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.2.tar.xz
-    tar -xJvf ruby-4.0.2.tar.xz
-    cd ruby-4.0.2
-    ./configure --prefix=/opt/rubies/ruby-4.0.2
+    wget https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.3.tar.xz
+    tar -xJvf ruby-4.0.3.tar.xz
+    cd ruby-4.0.3
+    ./configure --prefix=/opt/rubies/ruby-4.0.3
     make
     sudo make install
 
 **Note:** macOS users must properly specify `./configure --with-openssl-dir=... --with-opt-dir=...` to compile Ruby against Homebrew's packages:
 
-    curl https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.2.tar.xz | tar -x
-    cd ruby-4.0.2
+    curl https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.3.tar.xz | tar -x
+    cd ruby-4.0.3
     ./configure \
-        --prefix="$HOME/.rubies/ruby-4.0.2" \
+        --prefix="$HOME/.rubies/ruby-4.0.3" \
         --with-gmp-dir="$(brew --prefix gmp)" \
         --with-libyaml-dir="$(brew --prefix libyaml)" \
         --with-openssl-dir="$(brew --prefix openssl)" \
