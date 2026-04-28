@@ -71,8 +71,7 @@ CRuby, also known as MRI (Matz's Ruby Implementation), is the defacto [Ruby] and
 
 ## Installation
 
-    wget https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.3.tar.xz
-    tar -xJvf ruby-4.0.3.tar.xz
+    wget -O- https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.3.tar.xz | tar -xJ
     cd ruby-4.0.3
     ./configure --prefix=/opt/rubies/ruby-4.0.3
     make
