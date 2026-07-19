@@ -77,7 +77,7 @@ CRuby, also known as MRI (Matz's Ruby Implementation), is the defacto [Ruby] and
     make
     sudo make install
 
-**macOS note:** Flags like `--with-openssl-dir=...` are needed for `./configure` to find Homebrew's packages:
+**macOS:** use the following instead to install with Homebrew dependencies:
 
     curl https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.6.tar.xz | tar -x
     cd ruby-4.0.6
