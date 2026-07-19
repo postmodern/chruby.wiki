@@ -73,7 +73,7 @@ CRuby, also known as MRI (Matz's Ruby Implementation), is the defacto [Ruby] and
 
     curl https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.6.tar.xz | tar -xJ
     cd ruby-4.0.6
-    ./configure --prefix=/opt/rubies/ruby-4.0.6
+    ./configure --prefix="$HOME/.rubies/ruby-4.0.6"
     make
     sudo make install
 
