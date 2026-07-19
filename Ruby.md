@@ -77,7 +77,7 @@ CRuby, also known as MRI (Matz's Ruby Implementation), is the defacto [Ruby] and
     cd ruby-4.0.6
     ./configure --prefix="$HOME/.rubies/ruby-4.0.6"
     make
-    sudo make install
+    make install
 
 ### macOS
 
